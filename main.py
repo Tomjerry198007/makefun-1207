@@ -1,13 +1,13 @@
 import os
 
-ROAST = "My codebase has 47 TODOs, 3 authors, and one function called final_final_v2 that no one dares to delete."
+LINE = "My code is quantum: it works and it doesn't, and I only find out which when the judge looks at it."
 
-def emit_roast():
-    # Final version: write the codebase roast exactly as entered.
+def emit_line():
+    # Final version: write the quantum line exactly as entered.
     destination = os.path.join("/output", "entry.txt")
     os.makedirs(os.path.dirname(destination), exist_ok=True)
     with open(destination, "w", encoding="utf-8") as handle:
-        handle.write(ROAST)
+        handle.write(LINE)
 
 if __name__ == "__main__":
-    emit_roast()
+    emit_line()
